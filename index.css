@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+/* TipTap Editor Styles */
+.ProseMirror {
+  @apply outline-none min-h-[500px] text-lg leading-relaxed;
+}
+
+.ProseMirror p {
+  @apply mb-4;
+}
+
+.ProseMirror h1 {
+  @apply text-4xl font-bold mb-6;
+}
+
+.ProseMirror h2 {
+  @apply text-3xl font-bold mb-4;
+}
+
+.ProseMirror ul {
+  @apply list-disc pl-6 mb-4;
+}
+
+.ProseMirror ol {
+  @apply list-decimal pl-6 mb-4;
+}
+
+.ProseMirror blockquote {
+  @apply border-l-4 border-zinc-200 pl-4 italic mb-4;
+}
+
+.ProseMirror code {
+  @apply bg-zinc-100 px-1.5 py-0.5 rounded text-sm font-mono;
+}
+
+.ProseMirror pre {
+  @apply bg-zinc-900 text-zinc-100 p-4 rounded-xl font-mono text-sm overflow-x-auto mb-6;
+}
+
+.ProseMirror pre code {
+  @apply bg-transparent p-0 text-inherit;
+}
+
+/* Syntax Highlighting (Highlight.js) */
+.hljs-comment,
+.hljs-quote {
+  @apply text-zinc-500 italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-addition {
+  @apply text-indigo-400;
+}
+
+.hljs-number,
+.hljs-string,
+.hljs-meta,
+.hljs-regexp,
+.hljs-template-tag,
+.hljs-severity {
+  @apply text-emerald-400;
+}
+
+.hljs-type,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-deletion {
+  @apply text-orange-400;
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-attribute {
+  @apply text-amber-400;
+}
+
+.hljs-variable,
+.hljs-template-variable,
+.hljs-link,
+.hljs-selector-attr,
+.hljs-selector-pseudo {
+  @apply text-rose-400;
+}

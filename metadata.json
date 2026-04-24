@@ -1,0 +1,5 @@
+{
+  "name": "SmartNotes HCI",
+  "description": "A note-taking application featuring a dynamic, context-aware sidebar based on HCI principles and temporal usage patterns.",
+  "requestFramePermissions": []
+}
